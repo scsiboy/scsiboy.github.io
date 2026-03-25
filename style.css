@@ -1,0 +1,157 @@
+body {
+  display: flex;
+  width: 1200px;
+  margin: auto;
+  height: 100vh;
+  font-family: "Times New Roman", Times, serif;
+  overflow: hidden;
+}
+
+nav {
+  text-align: right;
+  width: 250px;
+  min-width: 250px;
+  padding: 48px 40px;
+}
+
+nav h1 {
+  font-size: 1.5rem;
+  font-weight: normal;
+  margin: 0 0 24px 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.25rem;
+  font-family: inherit;
+  padding: 0;
+  text-decoration: underline;
+  color: navy;
+}
+
+nav ul li button:hover {
+  background-color: #99ccff;
+  text-decoration: none;
+  color: black;
+}
+
+nav ul li button.active {
+  color: gray;
+  text-decoration: none;
+  cursor: default;
+}
+
+main {
+  padding: 24px;
+  overflow-y: auto;
+  flex: 1;
+  box-sizing: border-box;
+}
+
+main img {
+  display: block;
+  width: 750px;
+  max-width: calc(100% - 48px);
+  margin: 48px auto;
+  cursor: pointer;
+}
+
+/* Page content classes for JS-built pages */
+.content-page {
+  max-width: 850px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.about-title {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.about-name {
+  margin-bottom: 16px;
+}
+
+.contact-title {
+  margin-top: 18px;
+  font-weight: 600;
+}
+
+.contact-email a.email-link {
+  color: navy;
+  text-decoration: underline;
+}
+
+#lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: white;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+#lightbox img {
+  max-width: 100%;
+  max-height: 90vh;
+  display: block;
+  margin: auto;
+}
+
+#lightbox button {
+  display: block;
+  margin-bottom: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-family: inherit;
+  padding: 0;
+  text-decoration: underline;
+  color: navy;
+}
+
+@media (max-width: 600px) {
+  body {
+    flex-direction: column;
+    height: auto;
+    overflow: auto;
+  }
+
+  nav {
+    height: auto;
+    width: 100%;
+    min-width: 100%;
+    padding: 16px;
+  }
+
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  nav ul li {
+    margin-bottom: 0;
+  }
+
+  main {
+    height: auto;
+    overflow: visible;
+    padding: 16px;
+  }
+
+  main img {
+    width: 100%;
+  }
+}
