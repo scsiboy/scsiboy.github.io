@@ -6,6 +6,22 @@
     <title>Finn Baskerville Parsons</title>
     <link rel="stylesheet" href="style.css" />
   </head>
+
+  <!-- Google tag (gtag.js) -->
+  <script
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-R8RQJBRL0Y"
+  ></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+
+    gtag("config", "G-R8RQJBRL0Y");
+  </script>
+
   <body>
     <nav>
       <h1>Finn Baskerville Parsons</h1>
@@ -13,7 +29,11 @@
       <ul id="project-nav"></ul>
       <br />
       <ul>
-        <li><button id="btn-about" onclick="showPage('about')">Information</button></li>
+        <li>
+          <button id="btn-about" onclick="showPage('about')">
+            Information
+          </button>
+        </li>
       </ul>
     </nav>
 
