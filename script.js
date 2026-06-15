@@ -1,4 +1,4 @@
-const home = "projects/home/img20260122_17311822.jpg";
+const home = "projects/home/home.jpg";
 
 const projects = {
   her_hands: {
